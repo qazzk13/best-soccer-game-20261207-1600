@@ -563,6 +563,8 @@ export class Match {
     this.commentary = 'Harbour Lights work it through midfield, Ember pressing high.';
     if (name === 'goal') {
       this.score = [2, 1];
+      this.half = 2;
+      this.clock = 30; // reads 63' on the match clock
       this.state = 'goal';
       this.stateTimer = 999;
       this.lastScorer = { team: 0, player: home[4], minute: 63 };
